@@ -1,0 +1,14 @@
+[CLOSED] Port 21 (FTP)
+[CLOSED] Port 22 (SSH)
+[CLOSED] Port 23 (Telnet)
+[CLOSED] Port 25 (SMTP)
+[CLOSED] Port 53 (DNS)
+[CLOSED] Port 80 (HTTP)
+[CLOSED] Port 110 (POP3)
+[CLOSED] Port 139 (NetBIOS)
+[CLOSED] Port 143 (IMAP)
+[CLOSED] Port 443 (HTTPS)
+[CLOSED] Port 445 (SMB)
+[CLOSED] Port 3389 (RDP)
+
+Scan finished. Total open ports: 0
